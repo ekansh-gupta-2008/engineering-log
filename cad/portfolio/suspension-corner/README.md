@@ -12,7 +12,7 @@ A static double-wishbone suspension corner (lower A-arm, upper A-arm, upright, h
 | Full Assembly | ✅ |
 
 Folder: `cad/portfolio/suspension-corner/`  
-Scope: static assembly (correct trapezoid geometry, camber-gain principle demonstrated). Full kinematics/roll-centre simulation deferred until Team Fateh mentorship + reference car are available.  
+Scope: static assembly (correct trapezoid geometry, camber-gain principle demonstrated). Full kinematics/roll-centre simulation   
 Completed: July 2026 (rebuilt after a first attempt had incorrect A-arm-to-upright anatomy)
 
 ---
