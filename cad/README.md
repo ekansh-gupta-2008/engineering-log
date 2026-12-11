@@ -59,7 +59,6 @@ A complete double-wishbone suspension corner (wishbone + upright + hub + brake d
 | Brake Disc | ✅ |
 | Full Assembly | ✅ |
 
-**Complete ✅ — static double wishbone assembly, Jul 2026** (rebuilt after a first attempt had incorrect anatomy — see Week 8–9 log for the offset-plane fix). Kinematic simulation reserved for when Team Fateh mentors + a reference car are available.
 
 Folder: `cad/portfolio/suspension-corner/`
 
