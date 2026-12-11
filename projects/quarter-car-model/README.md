@@ -37,7 +37,6 @@ cs_wheel = c_damper * MR^2
 | `cs` | 1,200 N·s/m | Damper coefficient at the wheel | Assumed |
 | `kt` | 75,000 N/m | Tire vertical stiffness | Assumed |
 
-Next version replaces `mu` and `ks`/`cs` (via MR) with values taken from the CAD corner.
 
 ## Results
 
