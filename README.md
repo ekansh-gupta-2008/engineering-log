@@ -18,7 +18,7 @@ A 4-year public log of everything I'm learning toward a German MSc in Automotive
 | CAD | Fusion 360 → CATIA/NX (Sem 4) | 30-day course ✅ · static suspension corner ✅ | Suspension kinematics — camber gain, roll centre |
 | MATLAB/Simulink | Vehicle dynamics models | Quarter-car ride model ✅ | Simulink |
 | Python | CS50P → numpy/matplotlib → automotive data | CS50P Wk 0–7 ✅ | Wk 8 (OOP) → Wk 9 → final project |
-| German | VHS-Lernportal — single structured A1–C1 track | In progress | Goethe A1 — 2027, Goethe-Institut New Delhi |
+| German | VHS-Lernportal — single structured A1–C1 track | In progress | Goethe A1 — May / Jun 2027, Goethe-Institut New Delhi |
 | ANSYS | Structural FEA + thermal CFD | From Sem 3 | — |
 
 ---
