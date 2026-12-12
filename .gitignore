@@ -1,0 +1,22 @@
+# MATLAB / Simulink
+*.asv
+*.m~
+*.mex*
+slprj/
+*.slxc
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Editors
+.vscode/
+.idea/
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
