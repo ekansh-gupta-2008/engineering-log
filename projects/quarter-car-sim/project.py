@@ -170,7 +170,7 @@ def save_plot(
     ax2.grid(True, alpha=0.3)
 
     plt.tight_layout()
-    plt.savefig(output_path, dpi=150)
+    plt.savefig(output_path, dpi=300, bbox_inches="tight")
     plt.close(fig)
 
 
