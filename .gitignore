@@ -1,20 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+
 # MATLAB / Simulink
 *.asv
 *.m~
 *.mex*
 slprj/
 *.slxc
+*.autosave
+*.slx.r*
 
-# Python
-__pycache__/
-*.pyc
-.venv/
-venv/
-.ipynb_checkpoints/
+# CAD temp / backups
+*.bak
+*.tmp
+*.f3d.bak
+*.f3z.bak
+*.dwl
+*.dwl2
+~$*
+*.lck
+
+# Repomix
+repomix-output.xml
 
 # Editors
 .vscode/
 .idea/
+*.swp
 
 # OS junk
 .DS_Store

@@ -1,0 +1,35 @@
+{
+  "output": {
+    "filePath": "repomix-output.xml",
+    "style": "xml"
+  },
+  "include": [
+    "README.md",
+    "german-progress.md",
+    "logs/sem-2.md",
+    "projects/**",
+    "cad/**/README.md"
+  ],
+  "ignore": {
+    "useGitignore": true,
+    "useDefaultPatterns": true,
+    "customPatterns": [
+      "repomix-output.xml",
+      "logs/2026-pre-college.md",
+      "logs/pre-college-weekly-log.md",
+      "logs/sem-1.md",
+      "coursework/**",
+      "**/*.f3d",
+      "**/*.f3z",
+      "**/*.step",
+      "**/*.stp",
+      "**/*.stl",
+      "**/*.png",
+      "**/*.jpg",
+      "**/*.pdf",
+      "**/*.mat",
+      "**/*.slx",
+      "**/*.mlx"
+    ]
+  }
+}
